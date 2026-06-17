@@ -27,7 +27,7 @@
   },
   "dependencies": {
     "file-type": "^22.0.1",
-    "sharp": "^0.34.1",
+    "sharp": "^0.35.1",
     "yargs": "^17.7.2"
   },
   "devDependencies": {
